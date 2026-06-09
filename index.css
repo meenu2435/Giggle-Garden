@@ -1,0 +1,291 @@
+ul{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    text-decoration-line: none;
+}
+*{
+    box-sizing: border-box;
+}
+ :root{
+    --bg-1: #f8f4ff;
+    --bg-2: #eef7ff;
+    --surface: rgba(255, 255, 255, 0.78);
+    --surface-strong: rgba(255, 255, 255, 0.9);
+    --text-main: #23324a;
+    --text-soft: #4b5f7a;
+    --accent: #6d28d9;
+    --accent-2: #0ea5e9;
+    --border: rgba(109, 40, 217, 0.16);
+ }
+body.page-index{
+    background-image:
+        linear-gradient(rgba(248, 244, 255, 0.22), rgba(248, 244, 255, 0.22)),
+        url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1600&q=80");
+}
+body.page-home{
+    background-image:
+        linear-gradient(rgba(248, 244, 255, 0.22), rgba(248, 244, 255, 0.22)),
+        url("https://images.unsplash.com/photo-1468327768560-75b778cbb551?auto=format&fit=crop&w=1600&q=80");
+}
+body.page-about{
+    background-image:
+        linear-gradient(rgba(248, 244, 255, 0.22), rgba(248, 244, 255, 0.22)),
+        url("https://t4.ftcdn.net/jpg/04/20/62/67/360_F_420626747_Bqp7FOBWwerrHzlOefkjerIgvGAOJU8L.jpg");
+}
+body.page-contact{
+    background-image:
+    linear-gradient(rgba(248, 244, 255, 0.12), rgba(248, 244, 255, 0.12)),
+    url("https://media.istockphoto.com/id/2211253732/photo/beautiful-flower-garden-scenery-with-a-variety-of-flowers-in-bloom.jpg?s=612x612&w=0&k=20&c=qm9hcXzJ0y0ktn8irLE3aZhtAqROKCkEymCUHxJecd0=");
+}
+body.page-rose{
+    background-image:
+        linear-gradient(rgba(248, 244, 255, 0.22), rgba(248, 244, 255, 0.22)),
+        url("https://media.istockphoto.com/id/501616115/photo/rose-and-rose-buds.jpg?s=612x612&w=0&k=20&c=4ADsM65l46lPo9LP7CA1k1AkpS7OA1UOHkc4BXR25P0=");
+}
+body.page-daisy{
+    background-image:
+        linear-gradient(rgba(248, 244, 255, 0.22), rgba(248, 244, 255, 0.22)),
+        url("https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1600&q=80");
+}
+body.page-tulip{
+    background-image:
+    linear-gradient(rgba(248, 244, 255, 0.22), rgba(248, 244, 255, 0.22)),
+    url("https://images.unsplash.com/photo-1468327768560-75b778cbb551?auto=format&fit=crop&w=1600&q=80");
+}
+body.page-lily{
+    background-image:
+        linear-gradient(rgba(248, 244, 255, 0.22), rgba(248, 244, 255, 0.22)),
+        url("https://bouqs.com/blog/wp-content/uploads/2023/08/lilly-8094912_1280-min-1080x720.png");
+}
+ nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    height: auto;
+    width: 100%;
+    padding: 16px 22px;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.28);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 14px 40px rgba(35, 50, 74, 0.08);
+ }   
+nav h1{
+    margin: 0;
+    color: var(--accent);
+    font-family: Georgia, "Times New Roman", serif;
+    letter-spacing: 0.6px;
+}
+ li{
+    text-decoration-line: none;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: transparent;
+    border-color: blueviolet;
+    border-width: 2px;
+    border-style: solid;
+ }
+li,a{
+    text-decoration-line: none;
+    color: var(--accent);
+    font-size: 20px;
+    font-weight: bold;
+    background-color: transparent;
+    border-radius:10px ;
+    padding: 19px;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+body{    
+    min-height: 100vh;
+    background-color: var(--bg-1);
+    background-image:
+        radial-gradient(circle at top left, rgba(109, 40, 217, 0.14), transparent 28%),
+        radial-gradient(circle at bottom right, rgba(14, 165, 233, 0.12), transparent 22%),
+        linear-gradient(135deg, var(--bg-1), var(--bg-2));
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: var(--text-main);
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+body.page-index, body.page-home, body.page-about, body.page-contact, body.page-rose, body.page-daisy, body.page-tulip, body.page-lily{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+main{
+    width: min(1100px, calc(100% - 32px));
+    margin: 28px auto 56px;
+}
+.hero{
+    padding: 30px 34px;
+    margin-bottom: 28px;
+    border-radius: 28px;
+    background: linear-gradient(135deg, rgba(255,255,255,0.42), rgba(255,255,255,0.18));
+    border: 1px solid var(--border);
+    box-shadow: 0 20px 60px rgba(35, 50, 74, 0.10);
+    backdrop-filter: blur(12px);
+}
+.hero h2,
+.hero h1{
+    margin: 0;
+    color: var(--accent);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 4vw, 4rem);
+}
+.hero .eyebrow{
+    margin: 0 0 10px;
+    color: var(--accent-2);
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+.hero .lead,
+main > p{
+    margin: 14px 0 0;
+    color: var(--text-soft);
+    font-size: 1.08rem;
+    line-height: 1.8;
+    max-width: 70ch;
+}
+.hero-note{
+    margin-top: 18px;
+    padding: 14px 18px;
+    border-radius: 18px;
+    background: rgba(109, 40, 217, 0.02);
+    color: var(--text-main);
+    font-weight: 600;
+    border: 1px solid rgba(109, 40, 217, 0.14);
+}
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+}
+.flower-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-top: 24px;
+}
+.flower-link-card{
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    padding: 18px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.34);
+    border: 1px solid var(--border);
+    box-shadow: 0 18px 48px rgba(35, 50, 74, 0.12);
+}
+.flower-link-card img{
+    width: 100% !important;
+    height: 240px !important;
+    margin: 0 !important;
+}
+.flower-link-card button{
+    width: 100%;
+    margin: 0;
+}
+.flower-card{
+    overflow: hidden;
+    border-radius: 28px;
+    background: rgba(255, 255, 255, 0.40);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 18px 48px rgba(35, 50, 74, 0.12);
+}
+.flower-card img{
+    display: block;
+    width: 100% !important;
+    height: min(420px, 54vw) !important;
+    object-fit: cover !important;
+    margin: 0 !important;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+.flower-card .caption{
+    padding: 18px 20px 22px;
+}
+.flower-card .caption h3{
+    margin: 0 0 8px;
+    color: var(--text-main);
+    font-size: 1.2rem;
+}
+.flower-card .caption p{
+    margin: 0;
+    color: var(--text-soft);
+    line-height: 1.7;
+}
+img{
+    display: block;
+    width: min(100%, 420px) !important;
+    height: 280px !important;
+    object-fit: cover !important;
+    margin: 20px auto !important;
+    border-radius: 18px;
+    border: 4px solid rgba(139, 92, 246, 0.06);
+    box-shadow: 0 18px 40px rgba(91, 33, 182, 0.05);
+}
+button{
+    background: linear-gradient(135deg, var(--accent), #8b5cf6);
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    border: 0;
+    border-radius:16px;
+    text-align: center;
+    padding: 14px 18px;
+    margin: 20px;
+    box-shadow: 0 10px 26px rgba(109, 40, 217, 0.28);
+}
+button a{
+    color: #ffffff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+button:hover{
+    background: linear-gradient(135deg, #5b21b6, #2563eb);
+    color: #ffffff;
+    cursor: pointer;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(37, 99, 235, 0.28);
+}
+li:hover{
+    background-color: transparent;
+    color: white;
+    cursor: pointer;
+    text-shadow: 2px 2px 4px rgba(253, 253, 255, 0.8);
+    box-shadow: 2px 2px 4px rgba(131, 1, 218, 0.8);
+}
+img:hover{
+    transform: translateY(-2px);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 22px 48px rgba(91, 33, 182, 0.22);
+}
+@media (max-width: 768px){
+    nav{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    ul{
+        flex-wrap: wrap;
+        padding: 0;
+        margin: 0;
+    }
+    .hero{
+        padding: 24px 20px;
+    }
+    .flower-grid,
+    .gallery{
+        grid-template-columns: 1fr;
+    }
+}
